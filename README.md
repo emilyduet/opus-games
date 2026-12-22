@@ -1,4 +1,4 @@
-# 19 款熱門玩法小遊戲，手機打開就能玩
+# 20 款熱門玩法小遊戲，手機打開就能玩
 
 全部用 **Claude Opus 5.6（強度 high）** 做的網頁遊戲。直接玩：**https://emilyduet.github.io/opus-games/**
 
@@ -20,6 +20,7 @@
 | [一顆珍珠變一億](https://emilyduet.github.io/opus-games/games/pearl/) | 數字門倍增 | 22 分 26 秒 | 5 次 | 487 | 準備中 |
 | [端湯滑雪](https://emilyduet.github.io/opus-games/games/soup/) | 平衡加閃避 | 25 分 03 秒 | 12 次 | 968 | 準備中 |
 | [倉鼠過馬路](https://emilyduet.github.io/opus-games/games/hamster/) | 過馬路 | 20 分 28 秒 | 11 次 | 752 | 準備中 |
+| [鬆餅疊疊樂](https://emilyduet.github.io/opus-games/games/pancake/) | 料理手感 | 24 分 21 秒 | 11 次 | 718 | 準備中 |
 | [畫什麼變什麼](https://emilyduet.github.io/opus-games/games/draw/) | 一筆畫物理 | 33 分 20 秒 | 12 次 | 960 | 準備中 |
 | [雪夜守燈塔](https://emilyduet.github.io/opus-games/games/tower/) | 塔防 | 22 分 36 秒 | 11 次 | 678 | 準備中 |
 | [彩色試管](https://emilyduet.github.io/opus-games/games/tube/) | 倒水分色 | 19 分 22 秒 | 7 次 | 631 | 準備中 |
@@ -41,6 +42,7 @@
 公開版和 AI 交出來的原檔不同的地方：
 
 - 公車站大塞車：手機上關卡名稱淡出以後，還會擋住手指，第 4 關有一台車點不到。我們實測發現後修好了。
+- 鬆餅疊疊樂：翻面的力道門檻調低（原本手指滑慢一點就折到，8 次有 7 次），折到以後更容易救回來；「再往上滑一次」的提示移到按鈕上方，不會蓋住按鈕
 
 ## 授權
 
