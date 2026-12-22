@@ -1,4 +1,4 @@
-# 13 款熱門玩法小遊戲，手機打開就能玩
+# 15 款熱門玩法小遊戲，手機打開就能玩
 
 全部用 **Claude Opus 5.6（強度 high）** 做的網頁遊戲。直接玩：**https://emilyduet.github.io/opus-games/**
 
@@ -14,9 +14,11 @@
 | [木板拆螺絲](https://emilyduet.github.io/opus-games/games/screw/) | 拆螺絲解謎 | 22 分 51 秒 | 21 次 | 836 | 準備中 |
 | [公車站大塞車](https://emilyduet.github.io/opus-games/games/bus/) | 塞車解謎 | 25 分 36 秒 | 9 次 | 811 | 準備中 |
 | [黑洞吃夜市](https://emilyduet.github.io/opus-games/games/hole/) | 黑洞吞吞吞 | 24 分 21 秒 | 19 次 | 701 | 準備中 |
+| [一顆珍珠變一億](https://emilyduet.github.io/opus-games/games/pearl/) | 數字門倍增 | 22 分 26 秒 | 5 次 | 487 | 準備中 |
 | [端湯滑雪](https://emilyduet.github.io/opus-games/games/soup/) | 平衡加閃避 | 25 分 03 秒 | 12 次 | 968 | 準備中 |
 | [倉鼠過馬路](https://emilyduet.github.io/opus-games/games/hamster/) | 過馬路 | 20 分 28 秒 | 11 次 | 752 | 準備中 |
 | [雪夜守燈塔](https://emilyduet.github.io/opus-games/games/tower/) | 塔防 | 22 分 36 秒 | 11 次 | 678 | 準備中 |
+| [彩色試管](https://emilyduet.github.io/opus-games/games/tube/) | 倒水分色 | 19 分 22 秒 | 7 次 | 631 | 準備中 |
 | [港邊釣魚](https://emilyduet.github.io/opus-games/games/fishing/) | 悠閒釣魚 | 23 分 41 秒 | 12 次 | 749 | 準備中 |
 | [末班車請關門](https://emilyduet.github.io/opus-games/games/door/) | 反應判斷 | 21 分 20 秒 | 28 次 | 858 | 準備中 |
 
