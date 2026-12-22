@@ -1,4 +1,4 @@
-# 18 款熱門玩法小遊戲，手機打開就能玩
+# 19 款熱門玩法小遊戲，手機打開就能玩
 
 全部用 **Claude Opus 5.6（強度 high）** 做的網頁遊戲。直接玩：**https://emilyduet.github.io/opus-games/**
 
@@ -20,6 +20,7 @@
 | [一顆珍珠變一億](https://emilyduet.github.io/opus-games/games/pearl/) | 數字門倍增 | 22 分 26 秒 | 5 次 | 487 | 準備中 |
 | [端湯滑雪](https://emilyduet.github.io/opus-games/games/soup/) | 平衡加閃避 | 25 分 03 秒 | 12 次 | 968 | 準備中 |
 | [倉鼠過馬路](https://emilyduet.github.io/opus-games/games/hamster/) | 過馬路 | 20 分 28 秒 | 11 次 | 752 | 準備中 |
+| [畫什麼變什麼](https://emilyduet.github.io/opus-games/games/draw/) | 一筆畫物理 | 33 分 20 秒 | 12 次 | 960 | 準備中 |
 | [雪夜守燈塔](https://emilyduet.github.io/opus-games/games/tower/) | 塔防 | 22 分 36 秒 | 11 次 | 678 | 準備中 |
 | [彩色試管](https://emilyduet.github.io/opus-games/games/tube/) | 倒水分色 | 19 分 22 秒 | 7 次 | 631 | 準備中 |
 | [港邊釣魚](https://emilyduet.github.io/opus-games/games/fishing/) | 悠閒釣魚 | 23 分 41 秒 | 12 次 | 749 | 準備中 |
