@@ -1,4 +1,4 @@
-# 15 款熱門玩法小遊戲，手機打開就能玩
+# 18 款熱門玩法小遊戲，手機打開就能玩
 
 全部用 **Claude Opus 5.6（強度 high）** 做的網頁遊戲。直接玩：**https://emilyduet.github.io/opus-games/**
 
@@ -9,11 +9,14 @@
 | [晴光公寓](https://emilyduet.github.io/opus-games/games/apt/) | 3D 公寓看裝潢 | 50 分 13 秒 | 34 次 | 841 | 準備中 |
 | [方塊塞滿滿](https://emilyduet.github.io/opus-games/games/block/) | 方塊消除 | 27 分 15 秒 | 6 次 | 633 | 準備中 |
 | [箭頭逃出去](https://emilyduet.github.io/opus-games/games/arrow/) | 箭頭解謎 | 18 分 03 秒 | 7 次 | 482 | 準備中 |
+| [迴轉壽司分色](https://emilyduet.github.io/opus-games/games/sushi/) | 輸送帶分色 | 29 分 35 秒 | 7 次 | 543 | 準備中 |
 | [湯圓合合看](https://emilyduet.github.io/opus-games/games/tang/) | 掉落合成 | 32 分 03 秒 | 8 次 | 671 | 準備中 |
 | [雜貨店收納王](https://emilyduet.github.io/opus-games/games/shop/) | 3D 收納三消 | 23 分 27 秒 | 11 次 | 800 | 準備中 |
 | [木板拆螺絲](https://emilyduet.github.io/opus-games/games/screw/) | 拆螺絲解謎 | 22 分 51 秒 | 21 次 | 836 | 準備中 |
 | [公車站大塞車](https://emilyduet.github.io/opus-games/games/bus/) | 塞車解謎 | 25 分 36 秒 | 9 次 | 811 | 準備中 |
 | [黑洞吃夜市](https://emilyduet.github.io/opus-games/games/hole/) | 黑洞吞吞吞 | 24 分 21 秒 | 19 次 | 701 | 準備中 |
+| [戳戳布丁](https://emilyduet.github.io/opus-games/games/pudding/) | 軟綿綿療癒玩具 | 41 分 20 秒 | 13 次 | 1,093 | 準備中 |
+| [珍奶丟給你](https://emilyduet.github.io/opus-games/games/boba/) | 丟東西給路人 | 35 分 23 秒 | 14 次 | 1,066 | 準備中 |
 | [一顆珍珠變一億](https://emilyduet.github.io/opus-games/games/pearl/) | 數字門倍增 | 22 分 26 秒 | 5 次 | 487 | 準備中 |
 | [端湯滑雪](https://emilyduet.github.io/opus-games/games/soup/) | 平衡加閃避 | 25 分 03 秒 | 12 次 | 968 | 準備中 |
 | [倉鼠過馬路](https://emilyduet.github.io/opus-games/games/hamster/) | 過馬路 | 20 分 28 秒 | 11 次 | 752 | 準備中 |
