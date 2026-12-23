@@ -6,7 +6,7 @@
 
 | 遊戲 | 玩法 | 製作時間 | 自己檢查 | 行數 | 影片 |
 |---|---|---|---|---|---|
-| [晴光公寓](https://emilyduet.github.io/opus-games/games/apt/) | 3D 公寓看裝潢 | 50 分 13 秒 | 34 次 | 841 | 準備中 |
+| [晴光公寓](https://emilyduet.github.io/opus-games/games/apt/) | 3D 公寓看裝潢 | 50 分 13 秒 | 34 次 | 841 | [看影片](https://youtu.be/EnHo403XvJk) |
 | [方塊塞滿滿](https://emilyduet.github.io/opus-games/games/block/) | 方塊消除 | 27 分 15 秒 | 6 次 | 633 | 準備中 |
 | [箭頭逃出去](https://emilyduet.github.io/opus-games/games/arrow/) | 箭頭解謎 | 18 分 03 秒 | 7 次 | 482 | 準備中 |
 | [迴轉壽司分色](https://emilyduet.github.io/opus-games/games/sushi/) | 輸送帶分色 | 29 分 35 秒 | 7 次 | 543 | 準備中 |
