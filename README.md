@@ -15,7 +15,7 @@
 | [木板拆螺絲](https://emilyduet.github.io/opus-games/games/screw/) | 拆螺絲解謎 | 22 分 51 秒 | 21 次 | 836 | [看影片](https://youtu.be/ikdRXBvGKLE) |
 | [公車站大塞車](https://emilyduet.github.io/opus-games/games/bus/) | 塞車解謎 | 25 分 36 秒 | 9 次 | 811 | [看影片](https://youtu.be/s016clR_1MI) |
 | [黑洞吃夜市](https://emilyduet.github.io/opus-games/games/hole/) | 黑洞吞吞吞 | 24 分 21 秒 | 19 次 | 701 | [看影片](https://youtu.be/OvWiHt2qpZ4) |
-| [戳戳布丁](https://emilyduet.github.io/opus-games/games/pudding/) | 軟綿綿療癒玩具 | 41 分 20 秒 | 13 次 | 1,093 | 準備中 |
+| [戳戳布丁](https://emilyduet.github.io/opus-games/games/pudding/) | 軟綿綿療癒玩具 | 41 分 20 秒 | 13 次 | 1,093 | [看影片](https://youtu.be/R4oKe0tNePM) |
 | [珍奶丟給你](https://emilyduet.github.io/opus-games/games/boba/) | 丟東西給路人 | 35 分 23 秒 | 14 次 | 1,066 | [看影片](https://youtu.be/sMcS_D927Bw) |
 | [一顆珍珠變一億](https://emilyduet.github.io/opus-games/games/pearl/) | 數字門倍增 | 22 分 26 秒 | 5 次 | 487 | 準備中 |
 | [端湯滑雪](https://emilyduet.github.io/opus-games/games/soup/) | 平衡加閃避 | 25 分 03 秒 | 12 次 | 968 | [看影片](https://youtu.be/D0kL_ppWfYs) |
