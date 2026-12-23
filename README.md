@@ -14,7 +14,7 @@
 | [雜貨店收納王](https://emilyduet.github.io/opus-games/games/shop/) | 3D 收納三消 | 23 分 27 秒 | 11 次 | 800 | 準備中 |
 | [木板拆螺絲](https://emilyduet.github.io/opus-games/games/screw/) | 拆螺絲解謎 | 22 分 51 秒 | 21 次 | 836 | 準備中 |
 | [公車站大塞車](https://emilyduet.github.io/opus-games/games/bus/) | 塞車解謎 | 25 分 36 秒 | 9 次 | 811 | 準備中 |
-| [黑洞吃夜市](https://emilyduet.github.io/opus-games/games/hole/) | 黑洞吞吞吞 | 24 分 21 秒 | 19 次 | 701 | 準備中 |
+| [黑洞吃夜市](https://emilyduet.github.io/opus-games/games/hole/) | 黑洞吞吞吞 | 24 分 21 秒 | 19 次 | 701 | [看影片](https://youtu.be/OvWiHt2qpZ4) |
 | [戳戳布丁](https://emilyduet.github.io/opus-games/games/pudding/) | 軟綿綿療癒玩具 | 41 分 20 秒 | 13 次 | 1,093 | 準備中 |
 | [珍奶丟給你](https://emilyduet.github.io/opus-games/games/boba/) | 丟東西給路人 | 35 分 23 秒 | 14 次 | 1,066 | 準備中 |
 | [一顆珍珠變一億](https://emilyduet.github.io/opus-games/games/pearl/) | 數字門倍增 | 22 分 26 秒 | 5 次 | 487 | 準備中 |
