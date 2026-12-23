@@ -12,7 +12,7 @@
 | [迴轉壽司分色](https://emilyduet.github.io/opus-games/games/sushi/) | 輸送帶分色 | 29 分 35 秒 | 7 次 | 543 | 準備中 |
 | [湯圓合合看](https://emilyduet.github.io/opus-games/games/tang/) | 掉落合成 | 32 分 03 秒 | 8 次 | 671 | [看影片](https://youtu.be/-E52PONHX1c) |
 | [雜貨店收納王](https://emilyduet.github.io/opus-games/games/shop/) | 3D 收納三消 | 23 分 27 秒 | 11 次 | 800 | 準備中 |
-| [木板拆螺絲](https://emilyduet.github.io/opus-games/games/screw/) | 拆螺絲解謎 | 22 分 51 秒 | 21 次 | 836 | 準備中 |
+| [木板拆螺絲](https://emilyduet.github.io/opus-games/games/screw/) | 拆螺絲解謎 | 22 分 51 秒 | 21 次 | 836 | [看影片](https://youtu.be/ikdRXBvGKLE) |
 | [公車站大塞車](https://emilyduet.github.io/opus-games/games/bus/) | 塞車解謎 | 25 分 36 秒 | 9 次 | 811 | 準備中 |
 | [黑洞吃夜市](https://emilyduet.github.io/opus-games/games/hole/) | 黑洞吞吞吞 | 24 分 21 秒 | 19 次 | 701 | [看影片](https://youtu.be/OvWiHt2qpZ4) |
 | [戳戳布丁](https://emilyduet.github.io/opus-games/games/pudding/) | 軟綿綿療癒玩具 | 41 分 20 秒 | 13 次 | 1,093 | 準備中 |
