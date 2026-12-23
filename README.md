@@ -22,7 +22,7 @@
 | [倉鼠過馬路](https://emilyduet.github.io/opus-games/games/hamster/) | 過馬路 | 20 分 28 秒 | 11 次 | 752 | [看影片](https://youtu.be/5cUo8-FwnwA) |
 | [鬆餅疊疊樂](https://emilyduet.github.io/opus-games/games/pancake/) | 料理手感 | 24 分 21 秒 | 11 次 | 718 | 準備中 |
 | [畫什麼變什麼](https://emilyduet.github.io/opus-games/games/draw/) | 一筆畫物理 | 33 分 20 秒 | 12 次 | 960 | 準備中 |
-| [雪夜守燈塔](https://emilyduet.github.io/opus-games/games/tower/) | 塔防 | 22 分 36 秒 | 11 次 | 678 | 準備中 |
+| [雪夜守燈塔](https://emilyduet.github.io/opus-games/games/tower/) | 塔防 | 22 分 36 秒 | 11 次 | 678 | [看影片](https://youtu.be/Zntt1Q4Gpzw) |
 | [彩色試管](https://emilyduet.github.io/opus-games/games/tube/) | 倒水分色 | 19 分 22 秒 | 7 次 | 631 | 準備中 |
 | [港邊釣魚](https://emilyduet.github.io/opus-games/games/fishing/) | 悠閒釣魚 | 23 分 41 秒 | 12 次 | 749 | [看影片](https://youtu.be/CVDz6dJCOAs) |
 | [末班車請關門](https://emilyduet.github.io/opus-games/games/door/) | 反應判斷 | 21 分 20 秒 | 28 次 | 858 | [看影片](https://youtu.be/vVXeRx8eyWY) |
